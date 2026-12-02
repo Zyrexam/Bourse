@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package bourse.v1;
+
+import "bourse/v1/engine.proto";
+
+message Execution {
+  string symbol = 1;
+  uint64 seq = 2; // counts a symbol's executions from one, no gaps, apply in order
+  uint64 input = 3; // the journal entry that caused it
+  int64 time = 4; // UTC nanoseconds
+  EventKind kind = 5;
+  uint64 order_id = 6; // the taker in a trade
+  string account = 7;
+  string client_id = 8;
+  Side side = 9;
+  int64 price = 10; // smallest unit, cents
+  int64 qty = 11;
+  uint64 maker_id = 12; // the resting order in a trade
+  string maker_account = 13;
+  string maker_client_id = 14;
+  string reason = 15; // why, for a rejection
+}
+
+message Deposit {
+  string account = 1;
+  string asset = 2; // USD, or a symbol
+  int64 amount = 3; // cents, or shares; its topic offset is its seq, no gaps
+}
