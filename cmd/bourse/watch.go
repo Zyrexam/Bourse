@@ -13,8 +13,8 @@ import (
 
 	"github.com/coder/websocket"
 
-	"github.com/fiston-user/bourse/internal/market"
-	"github.com/fiston-user/bourse/internal/marketdata"
+	"github.com/Zyrexam/Bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/marketdata"
 )
 
 const stream = "ws://localhost:8081/v1/stream?symbol="

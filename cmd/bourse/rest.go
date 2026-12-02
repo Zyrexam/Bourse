@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/fiston-user/bourse/internal/auth"
+	"github.com/Zyrexam/Bourse/internal/auth"
 )
 
 const gatewayURL = "http://localhost:8080"

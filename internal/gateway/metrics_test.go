@@ -9,7 +9,7 @@ import (
 
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
-	"github.com/fiston-user/bourse/internal/ratelimit"
+	"github.com/Zyrexam/Bourse/internal/ratelimit"
 )
 
 

@@ -7,9 +7,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/fiston-user/bourse/internal/engine"
-	"github.com/fiston-user/bourse/internal/journal"
-	"github.com/fiston-user/bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/engine"
+	"github.com/Zyrexam/Bourse/internal/journal"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
 
 

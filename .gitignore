@@ -1,0 +1,23 @@
+# binaries
+bin/
+dist/
+
+# local state and outputs
+tmp/
+var/
+coverage.out
+*.test
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# editor and OS noise
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+AUDIT.md
+

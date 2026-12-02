@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/fiston-user/bourse/internal/config"
+	"github.com/Zyrexam/Bourse/internal/config"
 )
 
 

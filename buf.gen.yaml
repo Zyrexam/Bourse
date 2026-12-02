@@ -3,7 +3,7 @@ managed:
   enabled: true
   override:
     - file_option: go_package_prefix
-      value: github.com/fiston-user/bourse/gen
+      value: github.com/Zyrexam/Bourse/gen
 plugins:
   - local: protoc-gen-go
     out: gen

@@ -11,11 +11,11 @@ import (
 	"strconv"
 	"time"
 
-	boursev1 "github.com/fiston-user/bourse/gen/bourse/v1"
-	"github.com/fiston-user/bourse/internal/auth"
-	"github.com/fiston-user/bourse/internal/market"
-	"github.com/fiston-user/bourse/internal/money"
-	"github.com/fiston-user/bourse/internal/ratelimit"
+	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	"github.com/Zyrexam/Bourse/internal/auth"
+	"github.com/Zyrexam/Bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/money"
+	"github.com/Zyrexam/Bourse/internal/ratelimit"
 )
 
 

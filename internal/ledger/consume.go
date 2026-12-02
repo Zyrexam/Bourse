@@ -16,8 +16,8 @@ import (
 	"github.com/twmb/franz-go/pkg/kerr"
 	"github.com/twmb/franz-go/pkg/kgo"
 
-	"github.com/fiston-user/bourse/internal/obs"
-	"github.com/fiston-user/bourse/internal/publish"
+	"github.com/Zyrexam/Bourse/internal/obs"
+	"github.com/Zyrexam/Bourse/internal/publish"
 )
 
 

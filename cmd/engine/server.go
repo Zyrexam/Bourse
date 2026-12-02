@@ -8,9 +8,9 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	boursev1 "github.com/fiston-user/bourse/gen/bourse/v1"
-	"github.com/fiston-user/bourse/internal/engine"
-	"github.com/fiston-user/bourse/internal/market"
+	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	"github.com/Zyrexam/Bourse/internal/engine"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
 
 

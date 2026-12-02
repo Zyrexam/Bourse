@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	boursev1 "github.com/fiston-user/bourse/gen/bourse/v1"
-	"github.com/fiston-user/bourse/internal/market"
-	"github.com/fiston-user/bourse/internal/marketdata"
+	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	"github.com/Zyrexam/Bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/marketdata"
 )
 
 

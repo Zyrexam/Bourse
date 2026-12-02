@@ -5,8 +5,8 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	"github.com/fiston-user/bourse/internal/book"
-	"github.com/fiston-user/bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/book"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
 
 var acme = market.Instrument{Symbol: "ACME", Decimals: 2, TickSize: 1, LotSize: 1}

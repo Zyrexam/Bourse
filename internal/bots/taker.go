@@ -7,7 +7,7 @@ import (
 	"math/rand/v2"
 	"time"
 
-	"github.com/fiston-user/bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
 
 

@@ -11,11 +11,11 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	boursev1 "github.com/fiston-user/bourse/gen/bourse/v1"
-	"github.com/fiston-user/bourse/internal/ledger"
-	"github.com/fiston-user/bourse/internal/market"
-	"github.com/fiston-user/bourse/internal/money"
-	"github.com/fiston-user/bourse/internal/pgtest"
+	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	"github.com/Zyrexam/Bourse/internal/ledger"
+	"github.com/Zyrexam/Bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/money"
+	"github.com/Zyrexam/Bourse/internal/pgtest"
 )
 
 

@@ -1,4 +1,4 @@
-module github.com/fiston-user/bourse
+module github.com/Zyrexam/Bourse
 
 go 1.27.1
 

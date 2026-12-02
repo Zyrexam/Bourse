@@ -8,9 +8,9 @@ import (
 	"github.com/twmb/franz-go/pkg/kgo"
 	"google.golang.org/protobuf/proto"
 
-	boursev1 "github.com/fiston-user/bourse/gen/bourse/v1"
-	"github.com/fiston-user/bourse/internal/ledger"
-	"github.com/fiston-user/bourse/internal/money"
+	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	"github.com/Zyrexam/Bourse/internal/ledger"
+	"github.com/Zyrexam/Bourse/internal/money"
 )
 
 

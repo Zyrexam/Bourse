@@ -9,8 +9,8 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/fiston-user/bourse/internal/auth"
-	"github.com/fiston-user/bourse/internal/migrate"
+	"github.com/Zyrexam/Bourse/internal/auth"
+	"github.com/Zyrexam/Bourse/internal/migrate"
 )
 
 

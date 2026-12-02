@@ -12,11 +12,9 @@ import (
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/fiston-user/bourse/internal/ledger"
-	"github.com/fiston-user/bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/ledger"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
-
-
 
 //go:embed migrations/*.sql
 var Migrations embed.FS
@@ -119,8 +117,14 @@ type Balance struct {
 
 
 func (s *Store) Balances(ctx context.Context, account string) ([]Balance, error) {
-	rows, _ := s.db.Query(ctx,
+	rows, err := s.db.Query(ctx,
 		`SELECT asset, available, held FROM balances WHERE account = $1 ORDER BY asset`, account)
+	if err != nil {
+		if rows != nil {
+			rows.Close()
+		}
+		return nil, err
+	}
 	return pgx.CollectRows(rows, pgx.RowToStructByPos[Balance])
 }
 

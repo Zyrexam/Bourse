@@ -18,9 +18,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/fiston-user/bourse/internal/auth"
-	"github.com/fiston-user/bourse/internal/bots"
-	"github.com/fiston-user/bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/auth"
+	"github.com/Zyrexam/Bourse/internal/bots"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
 
 

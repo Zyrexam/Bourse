@@ -86,9 +86,9 @@ load-accounts:
 
 .PHONY: cpu
 cpu:
-	@go tool pprof -top -cum -show bourse/internal -nodecount 12 \
+	@go tool pprof -top -cum -show Bourse/internal -nodecount 12 \
 		"http://localhost:$(PORT)/debug/pprof/profile?seconds=10" 2>/dev/null \
-		| sed -n '/flat%/,$$p' | sed 's|github.com/[^/]*/bourse/internal/||' | cut -c 31-
+		| sed -n '/flat%/,$$p' | sed 's|github.com/Zyrexam/Bourse/internal/||' | cut -c 31-
 
 .PHONY: images deploy backup drill
 images:

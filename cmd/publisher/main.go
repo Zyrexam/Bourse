@@ -13,11 +13,11 @@ import (
 
 	"github.com/twmb/franz-go/pkg/kgo"
 
-	"github.com/fiston-user/bourse/internal/config"
-	"github.com/fiston-user/bourse/internal/engine"
-	"github.com/fiston-user/bourse/internal/market"
-	"github.com/fiston-user/bourse/internal/obs"
-	"github.com/fiston-user/bourse/internal/publish"
+	"github.com/Zyrexam/Bourse/internal/config"
+	"github.com/Zyrexam/Bourse/internal/engine"
+	"github.com/Zyrexam/Bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/obs"
+	"github.com/Zyrexam/Bourse/internal/publish"
 )
 
 const topic = "executions"

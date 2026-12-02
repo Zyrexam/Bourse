@@ -10,7 +10,7 @@ import (
 	"github.com/twmb/franz-go/pkg/kgo"
 	"google.golang.org/protobuf/proto"
 
-	boursev1 "github.com/fiston-user/bourse/gen/bourse/v1"
+	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
 )
 
 

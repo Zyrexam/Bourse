@@ -1,6 +1,6 @@
 package book
 
-import "github.com/fiston-user/bourse/internal/market"
+import "github.com/Zyrexam/Bourse/internal/market"
 
 
 type node struct {

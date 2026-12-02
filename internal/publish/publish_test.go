@@ -11,11 +11,11 @@ import (
 	"github.com/twmb/franz-go/pkg/kgo"
 	"google.golang.org/protobuf/proto"
 
-	boursev1 "github.com/fiston-user/bourse/gen/bourse/v1"
-	"github.com/fiston-user/bourse/internal/engine"
-	"github.com/fiston-user/bourse/internal/journal"
-	"github.com/fiston-user/bourse/internal/market"
-	"github.com/fiston-user/bourse/internal/publish"
+	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	"github.com/Zyrexam/Bourse/internal/engine"
+	"github.com/Zyrexam/Bourse/internal/journal"
+	"github.com/Zyrexam/Bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/publish"
 )
 
 

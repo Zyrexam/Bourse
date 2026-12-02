@@ -12,8 +12,8 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/fiston-user/bourse/internal/ledger"
-	"github.com/fiston-user/bourse/internal/money"
+	"github.com/Zyrexam/Bourse/internal/ledger"
+	"github.com/Zyrexam/Bourse/internal/money"
 )
 
 

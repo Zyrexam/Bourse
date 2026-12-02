@@ -19,16 +19,16 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 
-	boursev1 "github.com/fiston-user/bourse/gen/bourse/v1"
-	"github.com/fiston-user/bourse/internal/auth"
-	"github.com/fiston-user/bourse/internal/config"
-	"github.com/fiston-user/bourse/internal/gateway"
-	"github.com/fiston-user/bourse/internal/ledger"
-	"github.com/fiston-user/bourse/internal/market"
-	"github.com/fiston-user/bourse/internal/migrate"
-	"github.com/fiston-user/bourse/internal/money"
-	"github.com/fiston-user/bourse/internal/obs"
-	"github.com/fiston-user/bourse/internal/ratelimit"
+	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	"github.com/Zyrexam/Bourse/internal/auth"
+	"github.com/Zyrexam/Bourse/internal/config"
+	"github.com/Zyrexam/Bourse/internal/gateway"
+	"github.com/Zyrexam/Bourse/internal/ledger"
+	"github.com/Zyrexam/Bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/migrate"
+	"github.com/Zyrexam/Bourse/internal/money"
+	"github.com/Zyrexam/Bourse/internal/obs"
+	"github.com/Zyrexam/Bourse/internal/ratelimit"
 )
 
 

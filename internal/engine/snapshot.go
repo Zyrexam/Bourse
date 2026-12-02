@@ -13,8 +13,8 @@ import (
 	"path/filepath"
 	"slices"
 
-	"github.com/fiston-user/bourse/internal/journal"
-	"github.com/fiston-user/bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/journal"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
 
 

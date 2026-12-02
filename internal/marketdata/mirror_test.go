@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/fiston-user/bourse/internal/marketdata"
+	"github.com/Zyrexam/Bourse/internal/marketdata"
 )
 
 

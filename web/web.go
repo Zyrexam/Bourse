@@ -5,6 +5,7 @@ import (
 	"net/http"
 )
 
+//go:embed app.js style.css index.html
 var files embed.FS
 
 func Handler() http.Handler {

@@ -27,14 +27,9 @@ const (
 // EngineServiceClient is the client API for EngineService service.
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
-//
-// EngineService takes orders and cancels for every symbol the engine trades.
 type EngineServiceClient interface {
-	// SubmitOrder sends an order to its symbol's book, and returns what happened to it.
 	SubmitOrder(ctx context.Context, in *SubmitOrderRequest, opts ...grpc.CallOption) (*SubmitOrderResponse, error)
-	// CancelOrder takes a resting order out of its book.
 	CancelOrder(ctx context.Context, in *CancelOrderRequest, opts ...grpc.CallOption) (*CancelOrderResponse, error)
-	// ListInstruments returns every instrument the engine trades, with its tick and lot sizes.
 	ListInstruments(ctx context.Context, in *ListInstrumentsRequest, opts ...grpc.CallOption) (*ListInstrumentsResponse, error)
 }
 
@@ -79,14 +74,9 @@ func (c *engineServiceClient) ListInstruments(ctx context.Context, in *ListInstr
 // EngineServiceServer is the server API for EngineService service.
 // All implementations must embed UnimplementedEngineServiceServer
 // for forward compatibility.
-//
-// EngineService takes orders and cancels for every symbol the engine trades.
 type EngineServiceServer interface {
-	// SubmitOrder sends an order to its symbol's book, and returns what happened to it.
 	SubmitOrder(context.Context, *SubmitOrderRequest) (*SubmitOrderResponse, error)
-	// CancelOrder takes a resting order out of its book.
 	CancelOrder(context.Context, *CancelOrderRequest) (*CancelOrderResponse, error)
-	// ListInstruments returns every instrument the engine trades, with its tick and lot sizes.
 	ListInstruments(context.Context, *ListInstrumentsRequest) (*ListInstrumentsResponse, error)
 	mustEmbedUnimplementedEngineServiceServer()
 }

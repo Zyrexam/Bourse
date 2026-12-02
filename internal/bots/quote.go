@@ -5,7 +5,7 @@ package bots
 import (
 	"math/rand/v2"
 
-	"github.com/fiston-user/bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
 
 

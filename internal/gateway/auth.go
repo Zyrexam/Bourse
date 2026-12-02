@@ -10,7 +10,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/fiston-user/bourse/internal/auth"
+	"github.com/Zyrexam/Bourse/internal/auth"
 )
 
 const (

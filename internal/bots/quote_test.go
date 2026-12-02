@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/fiston-user/bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
 
 var glbx = market.Instrument{Symbol: "GLBX", Decimals: 2, TickSize: 5, LotSize: 10}

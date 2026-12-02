@@ -9,7 +9,7 @@ import (
 	"syscall"
 	"testing"
 
-	"github.com/fiston-user/bourse/internal/journal"
+	"github.com/Zyrexam/Bourse/internal/journal"
 )
 
 

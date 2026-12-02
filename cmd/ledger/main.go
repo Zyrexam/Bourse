@@ -17,10 +17,10 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/twmb/franz-go/pkg/kgo"
 
-	"github.com/fiston-user/bourse/internal/config"
-	"github.com/fiston-user/bourse/internal/ledger"
-	"github.com/fiston-user/bourse/internal/migrate"
-	"github.com/fiston-user/bourse/internal/obs"
+	"github.com/Zyrexam/Bourse/internal/config"
+	"github.com/Zyrexam/Bourse/internal/ledger"
+	"github.com/Zyrexam/Bourse/internal/migrate"
+	"github.com/Zyrexam/Bourse/internal/obs"
 )
 
 

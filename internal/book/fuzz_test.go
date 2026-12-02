@@ -3,8 +3,8 @@ package book_test
 import (
 	"testing"
 
-	"github.com/fiston-user/bourse/internal/book"
-	"github.com/fiston-user/bourse/internal/market"
+	"github.com/Zyrexam/Bourse/internal/book"
+	"github.com/Zyrexam/Bourse/internal/market"
 )
 
 
