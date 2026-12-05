@@ -2,9 +2,9 @@
 // versions:
 // 	protoc-gen-go v1.36.11
 // 	protoc        (unknown)
-// source: bourse/v1/events.proto
+// source: bourse/events.proto
 
-package boursev1
+package bourse
 
 import (
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
@@ -27,11 +27,11 @@ type Execution struct {
 	Seq           uint64                 `protobuf:"varint,2,opt,name=seq,proto3" json:"seq,omitempty"`     // counts a symbol's executions from one, no gaps, apply in order
 	Input         uint64                 `protobuf:"varint,3,opt,name=input,proto3" json:"input,omitempty"` // the journal entry that caused it
 	Time          int64                  `protobuf:"varint,4,opt,name=time,proto3" json:"time,omitempty"`   // UTC nanoseconds
-	Kind          EventKind              `protobuf:"varint,5,opt,name=kind,proto3,enum=bourse.v1.EventKind" json:"kind,omitempty"`
+	Kind          EventKind              `protobuf:"varint,5,opt,name=kind,proto3,enum=bourse.EventKind" json:"kind,omitempty"`
 	OrderId       uint64                 `protobuf:"varint,6,opt,name=order_id,json=orderId,proto3" json:"order_id,omitempty"` // the taker in a trade
 	Account       string                 `protobuf:"bytes,7,opt,name=account,proto3" json:"account,omitempty"`
 	ClientId      string                 `protobuf:"bytes,8,opt,name=client_id,json=clientId,proto3" json:"client_id,omitempty"`
-	Side          Side                   `protobuf:"varint,9,opt,name=side,proto3,enum=bourse.v1.Side" json:"side,omitempty"`
+	Side          Side                   `protobuf:"varint,9,opt,name=side,proto3,enum=bourse.Side" json:"side,omitempty"`
 	Price         int64                  `protobuf:"varint,10,opt,name=price,proto3" json:"price,omitempty"` // smallest unit, cents
 	Qty           int64                  `protobuf:"varint,11,opt,name=qty,proto3" json:"qty,omitempty"`
 	MakerId       uint64                 `protobuf:"varint,12,opt,name=maker_id,json=makerId,proto3" json:"maker_id,omitempty"` // the resting order in a trade
@@ -44,7 +44,7 @@ type Execution struct {
 
 func (x *Execution) Reset() {
 	*x = Execution{}
-	mi := &file_bourse_v1_events_proto_msgTypes[0]
+	mi := &file_bourse_events_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -56,7 +56,7 @@ func (x *Execution) String() string {
 func (*Execution) ProtoMessage() {}
 
 func (x *Execution) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_events_proto_msgTypes[0]
+	mi := &file_bourse_events_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -69,7 +69,7 @@ func (x *Execution) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Execution.ProtoReflect.Descriptor instead.
 func (*Execution) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_events_proto_rawDescGZIP(), []int{0}
+	return file_bourse_events_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *Execution) GetSymbol() string {
@@ -188,7 +188,7 @@ type Deposit struct {
 
 func (x *Deposit) Reset() {
 	*x = Deposit{}
-	mi := &file_bourse_v1_events_proto_msgTypes[1]
+	mi := &file_bourse_events_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -200,7 +200,7 @@ func (x *Deposit) String() string {
 func (*Deposit) ProtoMessage() {}
 
 func (x *Deposit) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_events_proto_msgTypes[1]
+	mi := &file_bourse_events_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -213,7 +213,7 @@ func (x *Deposit) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Deposit.ProtoReflect.Descriptor instead.
 func (*Deposit) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_events_proto_rawDescGZIP(), []int{1}
+	return file_bourse_events_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *Deposit) GetAccount() string {
@@ -237,21 +237,21 @@ func (x *Deposit) GetAmount() int64 {
 	return 0
 }
 
-var File_bourse_v1_events_proto protoreflect.FileDescriptor
+var File_bourse_events_proto protoreflect.FileDescriptor
 
-const file_bourse_v1_events_proto_rawDesc = "" +
+const file_bourse_events_proto_rawDesc = "" +
 	"\n" +
-	"\x16bourse/v1/events.proto\x12\tbourse.v1\x1a\x16bourse/v1/engine.proto\"\xa8\x03\n" +
+	"\x13bourse/events.proto\x12\x06bourse\x1a\x13bourse/engine.proto\"\xa2\x03\n" +
 	"\tExecution\x12\x16\n" +
 	"\x06symbol\x18\x01 \x01(\tR\x06symbol\x12\x10\n" +
 	"\x03seq\x18\x02 \x01(\x04R\x03seq\x12\x14\n" +
 	"\x05input\x18\x03 \x01(\x04R\x05input\x12\x12\n" +
-	"\x04time\x18\x04 \x01(\x03R\x04time\x12(\n" +
-	"\x04kind\x18\x05 \x01(\x0e2\x14.bourse.v1.EventKindR\x04kind\x12\x19\n" +
+	"\x04time\x18\x04 \x01(\x03R\x04time\x12%\n" +
+	"\x04kind\x18\x05 \x01(\x0e2\x11.bourse.EventKindR\x04kind\x12\x19\n" +
 	"\border_id\x18\x06 \x01(\x04R\aorderId\x12\x18\n" +
 	"\aaccount\x18\a \x01(\tR\aaccount\x12\x1b\n" +
-	"\tclient_id\x18\b \x01(\tR\bclientId\x12#\n" +
-	"\x04side\x18\t \x01(\x0e2\x0f.bourse.v1.SideR\x04side\x12\x14\n" +
+	"\tclient_id\x18\b \x01(\tR\bclientId\x12 \n" +
+	"\x04side\x18\t \x01(\x0e2\f.bourse.SideR\x04side\x12\x14\n" +
 	"\x05price\x18\n" +
 	" \x01(\x03R\x05price\x12\x10\n" +
 	"\x03qty\x18\v \x01(\x03R\x03qty\x12\x19\n" +
@@ -262,32 +262,32 @@ const file_bourse_v1_events_proto_rawDesc = "" +
 	"\aDeposit\x12\x18\n" +
 	"\aaccount\x18\x01 \x01(\tR\aaccount\x12\x14\n" +
 	"\x05asset\x18\x02 \x01(\tR\x05asset\x12\x16\n" +
-	"\x06amount\x18\x03 \x01(\x03R\x06amountB\x93\x01\n" +
-	"\rcom.bourse.v1B\vEventsProtoP\x01Z0github.com/Zyrexam/Bourse/gen/bourse/v1;boursev1\xa2\x02\x03BXX\xaa\x02\tBourse.V1\xca\x02\tBourse\\V1\xe2\x02\x15Bourse\\V1\\GPBMetadata\xea\x02\n" +
-	"Bourse::V1b\x06proto3"
+	"\x06amount\x18\x03 \x01(\x03R\x06amountB\x80\x01\n" +
+	"\n" +
+	"com.bourseB\vEventsProtoP\x01Z-github.com/Zyrexam/Bourse/internal/gen/bourse\xa2\x02\x03BXX\xaa\x02\x06Bourse\xca\x02\x06Bourse\xe2\x02\x12Bourse\\GPBMetadata\xea\x02\x06Bourseb\x06proto3"
 
 var (
-	file_bourse_v1_events_proto_rawDescOnce sync.Once
-	file_bourse_v1_events_proto_rawDescData []byte
+	file_bourse_events_proto_rawDescOnce sync.Once
+	file_bourse_events_proto_rawDescData []byte
 )
 
-func file_bourse_v1_events_proto_rawDescGZIP() []byte {
-	file_bourse_v1_events_proto_rawDescOnce.Do(func() {
-		file_bourse_v1_events_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_bourse_v1_events_proto_rawDesc), len(file_bourse_v1_events_proto_rawDesc)))
+func file_bourse_events_proto_rawDescGZIP() []byte {
+	file_bourse_events_proto_rawDescOnce.Do(func() {
+		file_bourse_events_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_bourse_events_proto_rawDesc), len(file_bourse_events_proto_rawDesc)))
 	})
-	return file_bourse_v1_events_proto_rawDescData
+	return file_bourse_events_proto_rawDescData
 }
 
-var file_bourse_v1_events_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
-var file_bourse_v1_events_proto_goTypes = []any{
-	(*Execution)(nil), // 0: bourse.v1.Execution
-	(*Deposit)(nil),   // 1: bourse.v1.Deposit
-	(EventKind)(0),    // 2: bourse.v1.EventKind
-	(Side)(0),         // 3: bourse.v1.Side
+var file_bourse_events_proto_msgTypes = make([]protoimpl.MessageInfo, 2)
+var file_bourse_events_proto_goTypes = []any{
+	(*Execution)(nil), // 0: bourse.Execution
+	(*Deposit)(nil),   // 1: bourse.Deposit
+	(EventKind)(0),    // 2: bourse.EventKind
+	(Side)(0),         // 3: bourse.Side
 }
-var file_bourse_v1_events_proto_depIdxs = []int32{
-	2, // 0: bourse.v1.Execution.kind:type_name -> bourse.v1.EventKind
-	3, // 1: bourse.v1.Execution.side:type_name -> bourse.v1.Side
+var file_bourse_events_proto_depIdxs = []int32{
+	2, // 0: bourse.Execution.kind:type_name -> bourse.EventKind
+	3, // 1: bourse.Execution.side:type_name -> bourse.Side
 	2, // [2:2] is the sub-list for method output_type
 	2, // [2:2] is the sub-list for method input_type
 	2, // [2:2] is the sub-list for extension type_name
@@ -295,27 +295,27 @@ var file_bourse_v1_events_proto_depIdxs = []int32{
 	0, // [0:2] is the sub-list for field type_name
 }
 
-func init() { file_bourse_v1_events_proto_init() }
-func file_bourse_v1_events_proto_init() {
-	if File_bourse_v1_events_proto != nil {
+func init() { file_bourse_events_proto_init() }
+func file_bourse_events_proto_init() {
+	if File_bourse_events_proto != nil {
 		return
 	}
-	file_bourse_v1_engine_proto_init()
+	file_bourse_engine_proto_init()
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_bourse_v1_events_proto_rawDesc), len(file_bourse_v1_events_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_bourse_events_proto_rawDesc), len(file_bourse_events_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   2,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_bourse_v1_events_proto_goTypes,
-		DependencyIndexes: file_bourse_v1_events_proto_depIdxs,
-		MessageInfos:      file_bourse_v1_events_proto_msgTypes,
+		GoTypes:           file_bourse_events_proto_goTypes,
+		DependencyIndexes: file_bourse_events_proto_depIdxs,
+		MessageInfos:      file_bourse_events_proto_msgTypes,
 	}.Build()
-	File_bourse_v1_events_proto = out.File
-	file_bourse_v1_events_proto_goTypes = nil
-	file_bourse_v1_events_proto_depIdxs = nil
+	File_bourse_events_proto = out.File
+	file_bourse_events_proto_goTypes = nil
+	file_bourse_events_proto_depIdxs = nil
 }

@@ -19,7 +19,7 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 
-	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	boursev1 "github.com/Zyrexam/Bourse/internal/gen/bourse"
 	"github.com/Zyrexam/Bourse/internal/auth"
 	"github.com/Zyrexam/Bourse/internal/config"
 	"github.com/Zyrexam/Bourse/internal/gateway"

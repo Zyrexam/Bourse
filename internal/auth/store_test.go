@@ -29,6 +29,7 @@ func TestStore(t *testing.T) {
 		t.Skipf("Postgres isn't running (make up starts it): %v", err)
 	}
 	defer db.Close()
+	t.Setenv("BOURSE_KEY_ENCRYPTION_KEY", "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef")
 	if err := migrate.Up(ctx, db, auth.Migrations); err != nil {
 		t.Fatal(err)
 	}

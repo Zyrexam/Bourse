@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	boursev1 "github.com/Zyrexam/Bourse/internal/gen/bourse"
 	"github.com/Zyrexam/Bourse/internal/market"
 	"github.com/Zyrexam/Bourse/internal/marketdata"
 )

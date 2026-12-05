@@ -48,6 +48,8 @@ func Consume(ctx context.Context, cl *kgo.Client, db *pgxpool.Pool, apply ApplyF
 		obs.Lag(fetches)
 		evs, err := decode(fetches)
 		if err != nil {
+			poison.Inc()
+			log.Warn("a Kafka record can't be decoded; halting to preserve order", "err", err)
 			return err
 		}
 		start := time.Now()

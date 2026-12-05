@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package bourse.v1;
+package bourse;
 
 service EngineService {
   rpc SubmitOrder(SubmitOrderRequest) returns (SubmitOrderResponse);

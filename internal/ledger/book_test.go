@@ -6,7 +6,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	boursev1 "github.com/Zyrexam/Bourse/internal/gen/bourse"
 	"github.com/Zyrexam/Bourse/internal/ledger"
 	"github.com/Zyrexam/Bourse/internal/pgtest"
 )

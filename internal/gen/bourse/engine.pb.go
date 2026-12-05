@@ -2,9 +2,9 @@
 // versions:
 // 	protoc-gen-go v1.36.11
 // 	protoc        (unknown)
-// source: bourse/v1/engine.proto
+// source: bourse/engine.proto
 
-package boursev1
+package bourse
 
 import (
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
@@ -54,11 +54,11 @@ func (x Side) String() string {
 }
 
 func (Side) Descriptor() protoreflect.EnumDescriptor {
-	return file_bourse_v1_engine_proto_enumTypes[0].Descriptor()
+	return file_bourse_engine_proto_enumTypes[0].Descriptor()
 }
 
 func (Side) Type() protoreflect.EnumType {
-	return &file_bourse_v1_engine_proto_enumTypes[0]
+	return &file_bourse_engine_proto_enumTypes[0]
 }
 
 func (x Side) Number() protoreflect.EnumNumber {
@@ -67,7 +67,7 @@ func (x Side) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use Side.Descriptor instead.
 func (Side) EnumDescriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{0}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{0}
 }
 
 type OrderType int32
@@ -103,11 +103,11 @@ func (x OrderType) String() string {
 }
 
 func (OrderType) Descriptor() protoreflect.EnumDescriptor {
-	return file_bourse_v1_engine_proto_enumTypes[1].Descriptor()
+	return file_bourse_engine_proto_enumTypes[1].Descriptor()
 }
 
 func (OrderType) Type() protoreflect.EnumType {
-	return &file_bourse_v1_engine_proto_enumTypes[1]
+	return &file_bourse_engine_proto_enumTypes[1]
 }
 
 func (x OrderType) Number() protoreflect.EnumNumber {
@@ -116,7 +116,7 @@ func (x OrderType) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use OrderType.Descriptor instead.
 func (OrderType) EnumDescriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{1}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{1}
 }
 
 type TimeInForce int32
@@ -155,11 +155,11 @@ func (x TimeInForce) String() string {
 }
 
 func (TimeInForce) Descriptor() protoreflect.EnumDescriptor {
-	return file_bourse_v1_engine_proto_enumTypes[2].Descriptor()
+	return file_bourse_engine_proto_enumTypes[2].Descriptor()
 }
 
 func (TimeInForce) Type() protoreflect.EnumType {
-	return &file_bourse_v1_engine_proto_enumTypes[2]
+	return &file_bourse_engine_proto_enumTypes[2]
 }
 
 func (x TimeInForce) Number() protoreflect.EnumNumber {
@@ -168,7 +168,7 @@ func (x TimeInForce) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use TimeInForce.Descriptor instead.
 func (TimeInForce) EnumDescriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{2}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{2}
 }
 
 type EventKind int32
@@ -213,11 +213,11 @@ func (x EventKind) String() string {
 }
 
 func (EventKind) Descriptor() protoreflect.EnumDescriptor {
-	return file_bourse_v1_engine_proto_enumTypes[3].Descriptor()
+	return file_bourse_engine_proto_enumTypes[3].Descriptor()
 }
 
 func (EventKind) Type() protoreflect.EnumType {
-	return &file_bourse_v1_engine_proto_enumTypes[3]
+	return &file_bourse_engine_proto_enumTypes[3]
 }
 
 func (x EventKind) Number() protoreflect.EnumNumber {
@@ -226,16 +226,16 @@ func (x EventKind) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use EventKind.Descriptor instead.
 func (EventKind) EnumDescriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{3}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{3}
 }
 
 type SubmitOrderRequest struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Symbol        string                 `protobuf:"bytes,1,opt,name=symbol,proto3" json:"symbol,omitempty"`
 	Account       string                 `protobuf:"bytes,2,opt,name=account,proto3" json:"account,omitempty"`
-	Side          Side                   `protobuf:"varint,3,opt,name=side,proto3,enum=bourse.v1.Side" json:"side,omitempty"`
-	Type          OrderType              `protobuf:"varint,4,opt,name=type,proto3,enum=bourse.v1.OrderType" json:"type,omitempty"`
-	TimeInForce   TimeInForce            `protobuf:"varint,5,opt,name=time_in_force,json=timeInForce,proto3,enum=bourse.v1.TimeInForce" json:"time_in_force,omitempty"`
+	Side          Side                   `protobuf:"varint,3,opt,name=side,proto3,enum=bourse.Side" json:"side,omitempty"`
+	Type          OrderType              `protobuf:"varint,4,opt,name=type,proto3,enum=bourse.OrderType" json:"type,omitempty"`
+	TimeInForce   TimeInForce            `protobuf:"varint,5,opt,name=time_in_force,json=timeInForce,proto3,enum=bourse.TimeInForce" json:"time_in_force,omitempty"`
 	Price         string                 `protobuf:"bytes,6,opt,name=price,proto3" json:"price,omitempty"` // decimal string like "101.25", empty for market
 	Qty           int64                  `protobuf:"varint,7,opt,name=qty,proto3" json:"qty,omitempty"`
 	PostOnly      bool                   `protobuf:"varint,8,opt,name=post_only,json=postOnly,proto3" json:"post_only,omitempty"`
@@ -246,7 +246,7 @@ type SubmitOrderRequest struct {
 
 func (x *SubmitOrderRequest) Reset() {
 	*x = SubmitOrderRequest{}
-	mi := &file_bourse_v1_engine_proto_msgTypes[0]
+	mi := &file_bourse_engine_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -258,7 +258,7 @@ func (x *SubmitOrderRequest) String() string {
 func (*SubmitOrderRequest) ProtoMessage() {}
 
 func (x *SubmitOrderRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_engine_proto_msgTypes[0]
+	mi := &file_bourse_engine_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -271,7 +271,7 @@ func (x *SubmitOrderRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SubmitOrderRequest.ProtoReflect.Descriptor instead.
 func (*SubmitOrderRequest) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{0}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *SubmitOrderRequest) GetSymbol() string {
@@ -347,7 +347,7 @@ type SubmitOrderResponse struct {
 
 func (x *SubmitOrderResponse) Reset() {
 	*x = SubmitOrderResponse{}
-	mi := &file_bourse_v1_engine_proto_msgTypes[1]
+	mi := &file_bourse_engine_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -359,7 +359,7 @@ func (x *SubmitOrderResponse) String() string {
 func (*SubmitOrderResponse) ProtoMessage() {}
 
 func (x *SubmitOrderResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_engine_proto_msgTypes[1]
+	mi := &file_bourse_engine_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -372,7 +372,7 @@ func (x *SubmitOrderResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SubmitOrderResponse.ProtoReflect.Descriptor instead.
 func (*SubmitOrderResponse) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{1}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *SubmitOrderResponse) GetOrderId() uint64 {
@@ -400,7 +400,7 @@ type CancelOrderRequest struct {
 
 func (x *CancelOrderRequest) Reset() {
 	*x = CancelOrderRequest{}
-	mi := &file_bourse_v1_engine_proto_msgTypes[2]
+	mi := &file_bourse_engine_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -412,7 +412,7 @@ func (x *CancelOrderRequest) String() string {
 func (*CancelOrderRequest) ProtoMessage() {}
 
 func (x *CancelOrderRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_engine_proto_msgTypes[2]
+	mi := &file_bourse_engine_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -425,7 +425,7 @@ func (x *CancelOrderRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CancelOrderRequest.ProtoReflect.Descriptor instead.
 func (*CancelOrderRequest) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{2}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *CancelOrderRequest) GetSymbol() string {
@@ -458,7 +458,7 @@ type CancelOrderResponse struct {
 
 func (x *CancelOrderResponse) Reset() {
 	*x = CancelOrderResponse{}
-	mi := &file_bourse_v1_engine_proto_msgTypes[3]
+	mi := &file_bourse_engine_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -470,7 +470,7 @@ func (x *CancelOrderResponse) String() string {
 func (*CancelOrderResponse) ProtoMessage() {}
 
 func (x *CancelOrderResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_engine_proto_msgTypes[3]
+	mi := &file_bourse_engine_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -483,7 +483,7 @@ func (x *CancelOrderResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CancelOrderResponse.ProtoReflect.Descriptor instead.
 func (*CancelOrderResponse) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{3}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *CancelOrderResponse) GetEvents() []*Event {
@@ -501,7 +501,7 @@ type ListInstrumentsRequest struct {
 
 func (x *ListInstrumentsRequest) Reset() {
 	*x = ListInstrumentsRequest{}
-	mi := &file_bourse_v1_engine_proto_msgTypes[4]
+	mi := &file_bourse_engine_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -513,7 +513,7 @@ func (x *ListInstrumentsRequest) String() string {
 func (*ListInstrumentsRequest) ProtoMessage() {}
 
 func (x *ListInstrumentsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_engine_proto_msgTypes[4]
+	mi := &file_bourse_engine_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -526,7 +526,7 @@ func (x *ListInstrumentsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListInstrumentsRequest.ProtoReflect.Descriptor instead.
 func (*ListInstrumentsRequest) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{4}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{4}
 }
 
 type ListInstrumentsResponse struct {
@@ -538,7 +538,7 @@ type ListInstrumentsResponse struct {
 
 func (x *ListInstrumentsResponse) Reset() {
 	*x = ListInstrumentsResponse{}
-	mi := &file_bourse_v1_engine_proto_msgTypes[5]
+	mi := &file_bourse_engine_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -550,7 +550,7 @@ func (x *ListInstrumentsResponse) String() string {
 func (*ListInstrumentsResponse) ProtoMessage() {}
 
 func (x *ListInstrumentsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_engine_proto_msgTypes[5]
+	mi := &file_bourse_engine_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -563,7 +563,7 @@ func (x *ListInstrumentsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListInstrumentsResponse.ProtoReflect.Descriptor instead.
 func (*ListInstrumentsResponse) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{5}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *ListInstrumentsResponse) GetInstruments() []*Instrument {
@@ -585,7 +585,7 @@ type Instrument struct {
 
 func (x *Instrument) Reset() {
 	*x = Instrument{}
-	mi := &file_bourse_v1_engine_proto_msgTypes[6]
+	mi := &file_bourse_engine_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -597,7 +597,7 @@ func (x *Instrument) String() string {
 func (*Instrument) ProtoMessage() {}
 
 func (x *Instrument) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_engine_proto_msgTypes[6]
+	mi := &file_bourse_engine_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -610,7 +610,7 @@ func (x *Instrument) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Instrument.ProtoReflect.Descriptor instead.
 func (*Instrument) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{6}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *Instrument) GetSymbol() string {
@@ -644,7 +644,7 @@ func (x *Instrument) GetLotSize() int64 {
 type Event struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Seq           uint64                 `protobuf:"varint,1,opt,name=seq,proto3" json:"seq,omitempty"`
-	Kind          EventKind              `protobuf:"varint,2,opt,name=kind,proto3,enum=bourse.v1.EventKind" json:"kind,omitempty"`
+	Kind          EventKind              `protobuf:"varint,2,opt,name=kind,proto3,enum=bourse.EventKind" json:"kind,omitempty"`
 	OrderId       uint64                 `protobuf:"varint,3,opt,name=order_id,json=orderId,proto3" json:"order_id,omitempty"`
 	MakerId       uint64                 `protobuf:"varint,4,opt,name=maker_id,json=makerId,proto3" json:"maker_id,omitempty"`
 	Price         string                 `protobuf:"bytes,5,opt,name=price,proto3" json:"price,omitempty"`
@@ -656,7 +656,7 @@ type Event struct {
 
 func (x *Event) Reset() {
 	*x = Event{}
-	mi := &file_bourse_v1_engine_proto_msgTypes[7]
+	mi := &file_bourse_engine_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -668,7 +668,7 @@ func (x *Event) String() string {
 func (*Event) ProtoMessage() {}
 
 func (x *Event) ProtoReflect() protoreflect.Message {
-	mi := &file_bourse_v1_engine_proto_msgTypes[7]
+	mi := &file_bourse_engine_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -681,7 +681,7 @@ func (x *Event) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Event.ProtoReflect.Descriptor instead.
 func (*Event) Descriptor() ([]byte, []int) {
-	return file_bourse_v1_engine_proto_rawDescGZIP(), []int{7}
+	return file_bourse_engine_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *Event) GetSeq() uint64 {
@@ -733,42 +733,42 @@ func (x *Event) GetReason() string {
 	return ""
 }
 
-var File_bourse_v1_engine_proto protoreflect.FileDescriptor
+var File_bourse_engine_proto protoreflect.FileDescriptor
 
-const file_bourse_v1_engine_proto_rawDesc = "" +
+const file_bourse_engine_proto_rawDesc = "" +
 	"\n" +
-	"\x16bourse/v1/engine.proto\x12\tbourse.v1\"\xb3\x02\n" +
+	"\x13bourse/engine.proto\x12\x06bourse\"\xaa\x02\n" +
 	"\x12SubmitOrderRequest\x12\x16\n" +
 	"\x06symbol\x18\x01 \x01(\tR\x06symbol\x12\x18\n" +
-	"\aaccount\x18\x02 \x01(\tR\aaccount\x12#\n" +
-	"\x04side\x18\x03 \x01(\x0e2\x0f.bourse.v1.SideR\x04side\x12(\n" +
-	"\x04type\x18\x04 \x01(\x0e2\x14.bourse.v1.OrderTypeR\x04type\x12:\n" +
-	"\rtime_in_force\x18\x05 \x01(\x0e2\x16.bourse.v1.TimeInForceR\vtimeInForce\x12\x14\n" +
+	"\aaccount\x18\x02 \x01(\tR\aaccount\x12 \n" +
+	"\x04side\x18\x03 \x01(\x0e2\f.bourse.SideR\x04side\x12%\n" +
+	"\x04type\x18\x04 \x01(\x0e2\x11.bourse.OrderTypeR\x04type\x127\n" +
+	"\rtime_in_force\x18\x05 \x01(\x0e2\x13.bourse.TimeInForceR\vtimeInForce\x12\x14\n" +
 	"\x05price\x18\x06 \x01(\tR\x05price\x12\x10\n" +
 	"\x03qty\x18\a \x01(\x03R\x03qty\x12\x1b\n" +
 	"\tpost_only\x18\b \x01(\bR\bpostOnly\x12\x1b\n" +
-	"\tclient_id\x18\t \x01(\tR\bclientId\"Z\n" +
+	"\tclient_id\x18\t \x01(\tR\bclientId\"W\n" +
 	"\x13SubmitOrderResponse\x12\x19\n" +
-	"\border_id\x18\x01 \x01(\x04R\aorderId\x12(\n" +
-	"\x06events\x18\x02 \x03(\v2\x10.bourse.v1.EventR\x06events\"a\n" +
+	"\border_id\x18\x01 \x01(\x04R\aorderId\x12%\n" +
+	"\x06events\x18\x02 \x03(\v2\r.bourse.EventR\x06events\"a\n" +
 	"\x12CancelOrderRequest\x12\x16\n" +
 	"\x06symbol\x18\x01 \x01(\tR\x06symbol\x12\x19\n" +
 	"\border_id\x18\x02 \x01(\x04R\aorderId\x12\x18\n" +
-	"\aaccount\x18\x03 \x01(\tR\aaccount\"?\n" +
-	"\x13CancelOrderResponse\x12(\n" +
-	"\x06events\x18\x01 \x03(\v2\x10.bourse.v1.EventR\x06events\"\x18\n" +
-	"\x16ListInstrumentsRequest\"R\n" +
-	"\x17ListInstrumentsResponse\x127\n" +
-	"\vinstruments\x18\x01 \x03(\v2\x15.bourse.v1.InstrumentR\vinstruments\"x\n" +
+	"\aaccount\x18\x03 \x01(\tR\aaccount\"<\n" +
+	"\x13CancelOrderResponse\x12%\n" +
+	"\x06events\x18\x01 \x03(\v2\r.bourse.EventR\x06events\"\x18\n" +
+	"\x16ListInstrumentsRequest\"O\n" +
+	"\x17ListInstrumentsResponse\x124\n" +
+	"\vinstruments\x18\x01 \x03(\v2\x12.bourse.InstrumentR\vinstruments\"x\n" +
 	"\n" +
 	"Instrument\x12\x16\n" +
 	"\x06symbol\x18\x01 \x01(\tR\x06symbol\x12\x1a\n" +
 	"\bdecimals\x18\x02 \x01(\x05R\bdecimals\x12\x1b\n" +
 	"\ttick_size\x18\x03 \x01(\x03R\btickSize\x12\x19\n" +
-	"\blot_size\x18\x04 \x01(\x03R\alotSize\"\xb9\x01\n" +
+	"\blot_size\x18\x04 \x01(\x03R\alotSize\"\xb6\x01\n" +
 	"\x05Event\x12\x10\n" +
-	"\x03seq\x18\x01 \x01(\x04R\x03seq\x12(\n" +
-	"\x04kind\x18\x02 \x01(\x0e2\x14.bourse.v1.EventKindR\x04kind\x12\x19\n" +
+	"\x03seq\x18\x01 \x01(\x04R\x03seq\x12%\n" +
+	"\x04kind\x18\x02 \x01(\x0e2\x11.bourse.EventKindR\x04kind\x12\x19\n" +
 	"\border_id\x18\x03 \x01(\x04R\aorderId\x12\x19\n" +
 	"\bmaker_id\x18\x04 \x01(\x04R\amakerId\x12\x14\n" +
 	"\x05price\x18\x05 \x01(\tR\x05price\x12\x10\n" +
@@ -793,56 +793,56 @@ const file_bourse_v1_engine_proto_rawDesc = "" +
 	"\x13EVENT_KIND_REJECTED\x10\x02\x12\x15\n" +
 	"\x11EVENT_KIND_TRADED\x10\x03\x12\x15\n" +
 	"\x11EVENT_KIND_RESTED\x10\x04\x12\x18\n" +
-	"\x14EVENT_KIND_CANCELLED\x10\x052\x85\x02\n" +
-	"\rEngineService\x12L\n" +
-	"\vSubmitOrder\x12\x1d.bourse.v1.SubmitOrderRequest\x1a\x1e.bourse.v1.SubmitOrderResponse\x12L\n" +
-	"\vCancelOrder\x12\x1d.bourse.v1.CancelOrderRequest\x1a\x1e.bourse.v1.CancelOrderResponse\x12X\n" +
-	"\x0fListInstruments\x12!.bourse.v1.ListInstrumentsRequest\x1a\".bourse.v1.ListInstrumentsResponseB\x93\x01\n" +
-	"\rcom.bourse.v1B\vEngineProtoP\x01Z0github.com/Zyrexam/Bourse/gen/bourse/v1;boursev1\xa2\x02\x03BXX\xaa\x02\tBourse.V1\xca\x02\tBourse\\V1\xe2\x02\x15Bourse\\V1\\GPBMetadata\xea\x02\n" +
-	"Bourse::V1b\x06proto3"
+	"\x14EVENT_KIND_CANCELLED\x10\x052\xf3\x01\n" +
+	"\rEngineService\x12F\n" +
+	"\vSubmitOrder\x12\x1a.bourse.SubmitOrderRequest\x1a\x1b.bourse.SubmitOrderResponse\x12F\n" +
+	"\vCancelOrder\x12\x1a.bourse.CancelOrderRequest\x1a\x1b.bourse.CancelOrderResponse\x12R\n" +
+	"\x0fListInstruments\x12\x1e.bourse.ListInstrumentsRequest\x1a\x1f.bourse.ListInstrumentsResponseB\x80\x01\n" +
+	"\n" +
+	"com.bourseB\vEngineProtoP\x01Z-github.com/Zyrexam/Bourse/internal/gen/bourse\xa2\x02\x03BXX\xaa\x02\x06Bourse\xca\x02\x06Bourse\xe2\x02\x12Bourse\\GPBMetadata\xea\x02\x06Bourseb\x06proto3"
 
 var (
-	file_bourse_v1_engine_proto_rawDescOnce sync.Once
-	file_bourse_v1_engine_proto_rawDescData []byte
+	file_bourse_engine_proto_rawDescOnce sync.Once
+	file_bourse_engine_proto_rawDescData []byte
 )
 
-func file_bourse_v1_engine_proto_rawDescGZIP() []byte {
-	file_bourse_v1_engine_proto_rawDescOnce.Do(func() {
-		file_bourse_v1_engine_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_bourse_v1_engine_proto_rawDesc), len(file_bourse_v1_engine_proto_rawDesc)))
+func file_bourse_engine_proto_rawDescGZIP() []byte {
+	file_bourse_engine_proto_rawDescOnce.Do(func() {
+		file_bourse_engine_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_bourse_engine_proto_rawDesc), len(file_bourse_engine_proto_rawDesc)))
 	})
-	return file_bourse_v1_engine_proto_rawDescData
+	return file_bourse_engine_proto_rawDescData
 }
 
-var file_bourse_v1_engine_proto_enumTypes = make([]protoimpl.EnumInfo, 4)
-var file_bourse_v1_engine_proto_msgTypes = make([]protoimpl.MessageInfo, 8)
-var file_bourse_v1_engine_proto_goTypes = []any{
-	(Side)(0),                       // 0: bourse.v1.Side
-	(OrderType)(0),                  // 1: bourse.v1.OrderType
-	(TimeInForce)(0),                // 2: bourse.v1.TimeInForce
-	(EventKind)(0),                  // 3: bourse.v1.EventKind
-	(*SubmitOrderRequest)(nil),      // 4: bourse.v1.SubmitOrderRequest
-	(*SubmitOrderResponse)(nil),     // 5: bourse.v1.SubmitOrderResponse
-	(*CancelOrderRequest)(nil),      // 6: bourse.v1.CancelOrderRequest
-	(*CancelOrderResponse)(nil),     // 7: bourse.v1.CancelOrderResponse
-	(*ListInstrumentsRequest)(nil),  // 8: bourse.v1.ListInstrumentsRequest
-	(*ListInstrumentsResponse)(nil), // 9: bourse.v1.ListInstrumentsResponse
-	(*Instrument)(nil),              // 10: bourse.v1.Instrument
-	(*Event)(nil),                   // 11: bourse.v1.Event
+var file_bourse_engine_proto_enumTypes = make([]protoimpl.EnumInfo, 4)
+var file_bourse_engine_proto_msgTypes = make([]protoimpl.MessageInfo, 8)
+var file_bourse_engine_proto_goTypes = []any{
+	(Side)(0),                       // 0: bourse.Side
+	(OrderType)(0),                  // 1: bourse.OrderType
+	(TimeInForce)(0),                // 2: bourse.TimeInForce
+	(EventKind)(0),                  // 3: bourse.EventKind
+	(*SubmitOrderRequest)(nil),      // 4: bourse.SubmitOrderRequest
+	(*SubmitOrderResponse)(nil),     // 5: bourse.SubmitOrderResponse
+	(*CancelOrderRequest)(nil),      // 6: bourse.CancelOrderRequest
+	(*CancelOrderResponse)(nil),     // 7: bourse.CancelOrderResponse
+	(*ListInstrumentsRequest)(nil),  // 8: bourse.ListInstrumentsRequest
+	(*ListInstrumentsResponse)(nil), // 9: bourse.ListInstrumentsResponse
+	(*Instrument)(nil),              // 10: bourse.Instrument
+	(*Event)(nil),                   // 11: bourse.Event
 }
-var file_bourse_v1_engine_proto_depIdxs = []int32{
-	0,  // 0: bourse.v1.SubmitOrderRequest.side:type_name -> bourse.v1.Side
-	1,  // 1: bourse.v1.SubmitOrderRequest.type:type_name -> bourse.v1.OrderType
-	2,  // 2: bourse.v1.SubmitOrderRequest.time_in_force:type_name -> bourse.v1.TimeInForce
-	11, // 3: bourse.v1.SubmitOrderResponse.events:type_name -> bourse.v1.Event
-	11, // 4: bourse.v1.CancelOrderResponse.events:type_name -> bourse.v1.Event
-	10, // 5: bourse.v1.ListInstrumentsResponse.instruments:type_name -> bourse.v1.Instrument
-	3,  // 6: bourse.v1.Event.kind:type_name -> bourse.v1.EventKind
-	4,  // 7: bourse.v1.EngineService.SubmitOrder:input_type -> bourse.v1.SubmitOrderRequest
-	6,  // 8: bourse.v1.EngineService.CancelOrder:input_type -> bourse.v1.CancelOrderRequest
-	8,  // 9: bourse.v1.EngineService.ListInstruments:input_type -> bourse.v1.ListInstrumentsRequest
-	5,  // 10: bourse.v1.EngineService.SubmitOrder:output_type -> bourse.v1.SubmitOrderResponse
-	7,  // 11: bourse.v1.EngineService.CancelOrder:output_type -> bourse.v1.CancelOrderResponse
-	9,  // 12: bourse.v1.EngineService.ListInstruments:output_type -> bourse.v1.ListInstrumentsResponse
+var file_bourse_engine_proto_depIdxs = []int32{
+	0,  // 0: bourse.SubmitOrderRequest.side:type_name -> bourse.Side
+	1,  // 1: bourse.SubmitOrderRequest.type:type_name -> bourse.OrderType
+	2,  // 2: bourse.SubmitOrderRequest.time_in_force:type_name -> bourse.TimeInForce
+	11, // 3: bourse.SubmitOrderResponse.events:type_name -> bourse.Event
+	11, // 4: bourse.CancelOrderResponse.events:type_name -> bourse.Event
+	10, // 5: bourse.ListInstrumentsResponse.instruments:type_name -> bourse.Instrument
+	3,  // 6: bourse.Event.kind:type_name -> bourse.EventKind
+	4,  // 7: bourse.EngineService.SubmitOrder:input_type -> bourse.SubmitOrderRequest
+	6,  // 8: bourse.EngineService.CancelOrder:input_type -> bourse.CancelOrderRequest
+	8,  // 9: bourse.EngineService.ListInstruments:input_type -> bourse.ListInstrumentsRequest
+	5,  // 10: bourse.EngineService.SubmitOrder:output_type -> bourse.SubmitOrderResponse
+	7,  // 11: bourse.EngineService.CancelOrder:output_type -> bourse.CancelOrderResponse
+	9,  // 12: bourse.EngineService.ListInstruments:output_type -> bourse.ListInstrumentsResponse
 	10, // [10:13] is the sub-list for method output_type
 	7,  // [7:10] is the sub-list for method input_type
 	7,  // [7:7] is the sub-list for extension type_name
@@ -850,27 +850,27 @@ var file_bourse_v1_engine_proto_depIdxs = []int32{
 	0,  // [0:7] is the sub-list for field type_name
 }
 
-func init() { file_bourse_v1_engine_proto_init() }
-func file_bourse_v1_engine_proto_init() {
-	if File_bourse_v1_engine_proto != nil {
+func init() { file_bourse_engine_proto_init() }
+func file_bourse_engine_proto_init() {
+	if File_bourse_engine_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_bourse_v1_engine_proto_rawDesc), len(file_bourse_v1_engine_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_bourse_engine_proto_rawDesc), len(file_bourse_engine_proto_rawDesc)),
 			NumEnums:      4,
 			NumMessages:   8,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_bourse_v1_engine_proto_goTypes,
-		DependencyIndexes: file_bourse_v1_engine_proto_depIdxs,
-		EnumInfos:         file_bourse_v1_engine_proto_enumTypes,
-		MessageInfos:      file_bourse_v1_engine_proto_msgTypes,
+		GoTypes:           file_bourse_engine_proto_goTypes,
+		DependencyIndexes: file_bourse_engine_proto_depIdxs,
+		EnumInfos:         file_bourse_engine_proto_enumTypes,
+		MessageInfos:      file_bourse_engine_proto_msgTypes,
 	}.Build()
-	File_bourse_v1_engine_proto = out.File
-	file_bourse_v1_engine_proto_goTypes = nil
-	file_bourse_v1_engine_proto_depIdxs = nil
+	File_bourse_engine_proto = out.File
+	file_bourse_engine_proto_goTypes = nil
+	file_bourse_engine_proto_depIdxs = nil
 }

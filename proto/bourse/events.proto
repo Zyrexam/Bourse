@@ -1,8 +1,8 @@
 syntax = "proto3";
 
-package bourse.v1;
+package bourse;
 
-import "bourse/v1/engine.proto";
+import "bourse/engine.proto";
 
 message Execution {
   string symbol = 1;

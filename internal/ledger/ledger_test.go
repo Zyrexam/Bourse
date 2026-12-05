@@ -4,7 +4,7 @@ import (
 	"math/rand/v2"
 	"testing"
 
-	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	boursev1 "github.com/Zyrexam/Bourse/internal/gen/bourse"
 	"github.com/Zyrexam/Bourse/internal/ledger"
 )
 

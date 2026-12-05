@@ -2,9 +2,9 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.2
 // - protoc             (unknown)
-// source: bourse/v1/engine.proto
+// source: bourse/engine.proto
 
-package boursev1
+package bourse
 
 import (
 	context "context"
@@ -19,9 +19,9 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	EngineService_SubmitOrder_FullMethodName     = "/bourse.v1.EngineService/SubmitOrder"
-	EngineService_CancelOrder_FullMethodName     = "/bourse.v1.EngineService/CancelOrder"
-	EngineService_ListInstruments_FullMethodName = "/bourse.v1.EngineService/ListInstruments"
+	EngineService_SubmitOrder_FullMethodName     = "/bourse.EngineService/SubmitOrder"
+	EngineService_CancelOrder_FullMethodName     = "/bourse.EngineService/CancelOrder"
+	EngineService_ListInstruments_FullMethodName = "/bourse.EngineService/ListInstruments"
 )
 
 // EngineServiceClient is the client API for EngineService service.
@@ -176,7 +176,7 @@ func _EngineService_ListInstruments_Handler(srv interface{}, ctx context.Context
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var EngineService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "bourse.v1.EngineService",
+	ServiceName: "bourse.EngineService",
 	HandlerType: (*EngineServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
@@ -193,5 +193,5 @@ var EngineService_ServiceDesc = grpc.ServiceDesc{
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
-	Metadata: "bourse/v1/engine.proto",
+	Metadata: "bourse/engine.proto",
 }

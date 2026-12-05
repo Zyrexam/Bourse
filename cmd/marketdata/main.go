@@ -22,7 +22,7 @@ import (
 	"github.com/Zyrexam/Bourse/internal/market"
 	"github.com/Zyrexam/Bourse/internal/marketdata"
 	"github.com/Zyrexam/Bourse/internal/obs"
-	"github.com/Zyrexam/Bourse/web"
+	"github.com/Zyrexam/Bourse/internal/web"
 )
 
 const topic = "executions"

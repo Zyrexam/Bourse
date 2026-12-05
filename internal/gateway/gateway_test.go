@@ -15,7 +15,7 @@ import (
 
 	"google.golang.org/grpc"
 
-	boursev1 "github.com/Zyrexam/Bourse/gen/bourse/v1"
+	boursev1 "github.com/Zyrexam/Bourse/internal/gen/bourse"
 	"github.com/Zyrexam/Bourse/internal/auth"
 	"github.com/Zyrexam/Bourse/internal/gateway"
 	"github.com/Zyrexam/Bourse/internal/market"
